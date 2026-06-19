@@ -8,6 +8,8 @@ class PortfolioBackEndApplicationTests {
 
     @Test
     fun contextLoads() {
+        // Verifies the full Spring context starts without errors.
+        // Uses H2 in-memory DB (configured in src/test/resources/application.yaml).
     }
 
 }

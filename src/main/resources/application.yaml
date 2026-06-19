@@ -1,3 +1,22 @@
 spring:
   application:
     name: portfolio-back-end
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/portfolio-back-end
+    username: user_mysql
+    password: pass_mysql
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+app:
+  admin:
+    username: ${ADMIN_USERNAME:admin}
+    password: ${ADMIN_PASSWORD:changeme}
+
+
